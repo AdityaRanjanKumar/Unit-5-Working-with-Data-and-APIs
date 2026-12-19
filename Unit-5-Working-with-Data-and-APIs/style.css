@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333333;
+    padding: 35px 15px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: #1f4e79;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: #666666;
+    margin-bottom: 20px;
+}
+
+#search-input {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto 20px auto;
+    padding: 10px 14px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+#status-msg {
+    text-align: center;
+    font-size: 15px;
+    color: #555555;
+    margin-bottom: 16px;
+}
+
+.error {
+    color: #cc3333;
+}
+
+.user-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    padding: 16px;
+}
+
+.card h3 {
+    color: #1f4e79;
+    margin-bottom: 8px;
+    font-size: 17px;
+}
+
+.card p {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #444444;
+}
+
+@media (max-width: 768px) {
+    .user-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .user-grid {
+        grid-template-columns: 1fr;
+    }
+}
